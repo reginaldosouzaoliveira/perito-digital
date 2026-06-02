@@ -2,7 +2,7 @@ const header = document.querySelector("[data-header]");
 const whatsappLinks = document.querySelectorAll("[data-whatsapp-link]");
 
 // Troque pelo WhatsApp oficial com DDI + DDD + número, apenas dígitos.
-const whatsappPhone = "5567999999999";
+const whatsappPhone = "5567992128462";
 const whatsappMessage = encodeURIComponent(
   "Olá, gostaria de solicitar uma análise pericial técnica."
 );
