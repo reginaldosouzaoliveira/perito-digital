@@ -31,7 +31,7 @@ branch `main` > folder `/root`.
 Antes de publicar, confirme o número em `script.js`:
 
 ```js
-const whatsappPhone = "5567992128462";
+const whatsappPhone = "55xx123456789";
 ```
 
 Use o formato com DDI e DDD, apenas números.
