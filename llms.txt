@@ -1,0 +1,31 @@
+# Reginaldo Souza Oliveira - Perito Judicial
+
+Landing page profissional de Reginaldo Souza Oliveira, perito judicial nomeado
+e assistente técnico em Perícia Digital, Grafotécnica e Documentoscopia.
+
+## Atuação
+
+- Laudos técnicos, pareceres, quesitos e assistência técnica judicial.
+- Análise de evidências digitais e documentais em processos judiciais.
+- Contratos digitais, assinatura eletrônica, termos de aceite e trilhas de auditoria.
+- WhatsApp, dispositivos móveis, logs, IP, geolocalização, metadados e biometria facial/selfie.
+- Grafotécnica, assinaturas, documentoscopia, rasuras, adulterações e autenticidade documental.
+
+## Público
+
+Juízes, advogados, partes, instituições, órgãos públicos e privados e
+profissionais do Direito que necessitam de análise técnica pericial em
+evidências digitais, documentos e assinaturas.
+
+## Conformidade
+
+A atuação observa limites legais, cadeia de custódia, preservação de evidências
+e boas práticas periciais. Não são realizados acessos clandestinos, invasões,
+quebras indevidas de senha ou procedimentos sem autorização legítima.
+
+## Contato
+
+- Site: https://reginaldosouzaoliveira.github.io/perito-digital/
+- E-mail: reginaldoperitodigital@gmail.com
+- LinkedIn: https://www.linkedin.com/in/reginaldo-souza-oliveira-perito
+- Currículo Lattes: http://lattes.cnpq.br/5627968576326244
