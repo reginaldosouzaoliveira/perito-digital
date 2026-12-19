@@ -1103,3 +1103,153 @@ h2 {
     height: 32px;
   }
 }
+
+
+/* ===== Seções adicionadas em 19/12/2026 ===== */
+.roles-grid,
+.roles-note,
+.investigation-grid,
+.investigation-note,
+.triage-box {
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 40px;
+}
+
+.roles-grid div {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding: 26px;
+  border-top: 4px solid var(--blue);
+  background: var(--white);
+  box-shadow: 0 14px 36px rgba(21, 33, 43, 0.07);
+}
+
+.roles-grid span {
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.roles-grid strong {
+  font-size: 1.12rem;
+}
+
+.roles-grid p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.roles-note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.investigation {
+  background: var(--blue-dark);
+  color: var(--white);
+}
+
+.investigation .section-heading h2 {
+  color: var(--white);
+}
+
+.investigation .section-kicker {
+  color: #8fc1e6;
+}
+
+.investigation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.investigation-grid article {
+  padding: 28px 26px 30px;
+  background: var(--blue-dark);
+  transition: background 180ms ease;
+}
+
+.investigation-grid article:hover {
+  background: #15395a;
+}
+
+.investigation-grid span {
+  display: inline-flex;
+  min-width: 36px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  margin-bottom: 20px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--white);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.investigation-grid h3 {
+  margin: 0 0 8px;
+  color: var(--white);
+  font-size: 1.15rem;
+}
+
+.investigation-grid p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.investigation-note {
+  margin-top: 26px;
+  padding: 18px 22px;
+  border-left: 4px solid var(--gold);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.triage {
+  background: var(--paper);
+}
+
+.triage-box {
+  padding: clamp(26px, 4vw, 44px);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--gold);
+  background: var(--white);
+}
+
+.triage-box h2 {
+  max-width: 760px;
+}
+
+.triage-box ul {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 1.04rem;
+}
+
+@media (max-width: 920px) {
+  .roles-grid,
+  .investigation-grid {
+    grid-template-columns: 1fr;
+  }
+}

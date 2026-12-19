@@ -28,17 +28,14 @@ branch `main` > folder `/root`.
 
 ## Contato
 
-Antes de publicar, confirme o número em `script.js`:
-
-```js
-const whatsappPhone = "55xx123456789";
-```
-
-Use o formato com DDI e DDD, apenas números.
+O número do WhatsApp está em `script.js` (`whatsappPhone = "5567992128462"`) e também
+fixo nos links do `index.html` e no QR Code `assets/img/whatsapp-qrcode.svg`. Se mudar
+o número, atualize os três lugares e gere um QR Code novo.
 
 ## Arquivos
 
 - `index.html`: estrutura, SEO e textos da landing page.
 - `styles.css`: visual responsivo e referências às imagens.
 - `script.js`: link do WhatsApp e comportamento do cabeçalho.
-- `assets/img/`: imagens locais usadas na página.
+- `privacidade.html`: política de privacidade (LGPD).
+- `assets/img/`: imagens locais usadas na página, `favicon.svg` e `og-image.jpg` (prévia de links).
