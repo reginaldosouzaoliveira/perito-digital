@@ -9,7 +9,7 @@
     'use strict';
     var QUIETO = matchMedia('(prefers-reduced-motion: reduce)').matches;
     var cv = document.getElementById('pd-fundo'), gl = cv.getContext('webgl', { antialias: false, alpha: false });
-    var cor = getComputedStyle(document.documentElement).getPropertyValue('--mira-primary').trim() || '#38C8F0';
+    var cor = getComputedStyle(document.documentElement).getPropertyValue('--ciano').trim() || '#38C8F0';
     var rgb = [1, 3, 5].map(function (i) { return parseInt(cor.slice(i, i + 2), 16) / 255; });
     var api = window.pdFundo = { ir: function () {}, pausa: false, ok: false };
     if (!gl) {   // sem WebGL: a foto vira fundo comum de cada slide

@@ -1,0 +1,10 @@
+Componentes de terceiros usados neste site
+
+D3 7 (assets/js/d3.v7.min.js): licença ISC, Mike Bostock. https://d3js.org
+Lucide (ícones embutidos no HTML): licença ISC. https://lucide.dev
+Simple Icons (ícones de WhatsApp, Instagram e Gmail): licença CC0 1.0. https://simpleicons.org
+Font Awesome Free Brands (ícone do LinkedIn, quando usado): licença CC BY 4.0. https://fontawesome.com
+Inter (assets/fonts): licença SIL OFL 1.1. https://rsms.me/inter
+Montserrat (letras da logo, em traçado): licença SIL OFL 1.1.
+
+As marcas e os símbolos de WhatsApp, Instagram, LinkedIn e Gmail pertencem aos seus titulares.
