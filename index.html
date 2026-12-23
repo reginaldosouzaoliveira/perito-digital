@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta
       name="description"
       content="Perícia digital, forense mobile, WhatsApp, contratos digitais, grafotécnica e documentoscopia. Assistência técnica em todo o Brasil. Campo Grande/MS."
@@ -10,7 +11,7 @@
     <title>Perito Digital Reginaldo Souza Oliveira | Perícia Digital e Documental</title>
     <link rel="canonical" href="https://reginaldosouzaoliveira.github.io/perito-digital/" />
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#102f4b" />
+    <meta name="theme-color" content="#000000" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Reginaldo Souza Oliveira · Perícia digital" />
@@ -42,524 +43,534 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=20261219" />
-  </head>
-  <body>
-    <header class="site-header" data-header>
-      <a class="brand" href="#inicio" aria-label="Reginaldo Souza Oliveira">
-        <span class="brand-mark">RSO</span>
-        <span>Reginaldo Souza Oliveira</span>
-      </a>
-      <nav class="nav" aria-label="Navegação principal">
-        <a href="#atuacao">Atuação</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#investigacao">Fraudes e incidentes</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <a class="header-action" href="#contato">Orientação inicial</a>
-    </header>
+    <script src="assets/vendor/tailwind.js"></script>
+    <script src="assets/vendor/lucide.js"></script>
+    <script src="assets/vendor/d3.v7.min.js"></script>
+    <link href="assets/vendor/inter.css" rel="stylesheet">
+    <style>
+        /* @MIRA:THEME:START */
+/* MIRA THEME: mira-dark (padrão)
+   Identidade clássica do canal: fundo preto, laranja vibrante,
+   glassmorphism no estilo clássico do canal. */
+:root {
+    --mira-primary: #38C8F0;
+    --mira-crop: #35D07F;
+    --mira-bg: #000000;
+    --mira-text: #ffffff;
+    --mira-text-soft: rgba(255, 255, 255, 0.70);
+    --mira-text-softer: rgba(255, 255, 255, 0.50);
+    --mira-card-bg: rgba(255, 255, 255, 0.05);
+    --mira-card-border: rgba(255, 255, 255, 0.10);
+    --mira-glow-soft: rgba(56, 200, 240, 0.15);
+    --mira-glow-strong: rgba(56, 200, 240, 0.25);
+    --mira-icon-bg: rgba(56, 200, 240, 0.15);
+    --mira-icon-border: rgba(56, 200, 240, 0.30);
+    --mira-pill-bg: rgba(255, 255, 255, 0.04);
+    --mira-pill-border: rgba(255, 255, 255, 0.08);
+    --mira-stage-glow: rgba(56, 200, 240, 0.06);
+    --mira-accent-2: #8BE3FA;
+}
 
-    <main>
-      <section class="hero" id="inicio">
-        <div class="hero-media" aria-hidden="true"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <p class="eyebrow">Perícia digital e documental</p>
-          <h1>Evidências digitais e documentais bem analisadas antes que sejam contestadas em juízo</h1>
-          <p class="hero-copy">
-            Análise técnica de WhatsApp e celulares, redes sociais, contratos digitais,
-            golpes e fraudes eletrônicas, incidentes em sites e nuvem, assinaturas e
-            documentos. Perito cadastrado no TRF3, TJMS e TJSE; assistência técnica e
-            consultoria em todo o Brasil.
-          </p>
-          <div class="hero-actions">
-            <a class="btn primary" data-whatsapp-link href="https://wa.me/5567992128462?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20inicial%20sobre%20uma%20prova%20digital.">Falar sobre o caso no WhatsApp</a>
-            <a class="btn secondary" href="#servicos">Ver áreas atendidas</a>
-          </div>
-          <dl class="hero-stats" aria-label="Diferenciais profissionais">
-            <div>
-              <dt>Rigor técnico</dt>
-              <dd>Metodologia, rastreabilidade e linguagem adequada aos autos.</dd>
-            </div>
-            <div>
-              <dt>Cadeia de custódia</dt>
-              <dd>Preservação e registro das evidências analisadas.</dd>
-            </div>
-            <div>
-              <dt>Assistência técnica</dt>
-              <dd>Apoio a quesitos, impugnações e manifestações processuais.</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
 
-      <section class="section intro" id="atuacao">
-        <div class="section-kicker">Atuação técnica</div>
-        <div class="intro-grid">
-          <h2>Laudos, pareceres e consultorias com linguagem técnica para uso processual.</h2>
-          <p>
-            O trabalho envolve dispositivos móveis, mensagens, redes sociais, sistemas,
-            serviços em nuvem, contratos digitais, documentos físicos e eletrônicos,
-            assinaturas, metadados, logs e trilhas de auditoria. Cada frente de atuação
-            tem papel próprio e é tratada separadamente.
-          </p>
-        </div>
-        <div class="roles-grid" aria-label="Frentes de atuação">
-          <div>
-            <span>Perito do juízo</span>
-            <strong>Cadastrado no TRF3, TJMS e TJSE</strong>
-            <p>Atuação por nomeação judicial, como auxiliar da Justiça, com imparcialidade e laudo dirigido ao processo.</p>
-          </div>
-          <div>
-            <span>Assistente técnico</span>
-            <strong>Em todo o Brasil</strong>
-            <p>Indicação pela parte ou pelo advogado para formular quesitos, acompanhar a perícia e emitir parecer técnico.</p>
-          </div>
-          <div>
-            <span>Consultoria e parcerias</span>
-            <strong>Perícia e tecnologia da informação</strong>
-            <p>Apoio a escritórios, empresas e colegas peritos em preservação de evidências, incidentes e análise técnica.</p>
-          </div>
-        </div>
-        <p class="roles-note">
-          Nos processos em que atua como perito do juízo, não presta assistência técnica a nenhuma das partes.
-        </p>
-      </section>
+/* ============================================================
+   MIRA — base.css
+   Estrutura compartilhada por todos os temas.
+   Os temas definem apenas as CSS variables (--mira-*).
+   ============================================================ */
 
-      <section class="trust-strip" aria-label="Compromissos de atuação">
-        <div>
-          <strong>Sigilo profissional</strong>
-          <span>Tratamento reservado de documentos, dados e evidências sensíveis.</span>
-        </div>
-        <div>
-          <strong>Preservação de evidências</strong>
-          <span>Procedimentos orientados à integridade, ao registro e à reprodutibilidade.</span>
-        </div>
-        <div>
-          <strong>Clareza para o processo</strong>
-          <span>Relatórios técnicos organizados para leitura judicial e uso em petições.</span>
-        </div>
-      </section>
+body {
+    background: var(--mira-bg);
+    min-height: 100vh;
+    color: var(--mira-text);
+    font-family: 'Inter', sans-serif;
+}
 
-      <section class="section problem" id="problema">
-        <div class="problem-copy">
-          <p class="section-kicker">Prova técnica</p>
-          <h2>Documentos e evidências digitais exigem método para ter força probatória.</h2>
-          <p>
-            Prints de conversas, contratos eletrônicos, assinaturas contestadas, arquivos,
-            e-mails, logs e registros de autenticação podem ser questionados pela
-            contraparte. A análise técnica busca identificar autenticidade, integridade,
-            autoria, contexto, inconsistências e limites da prova apresentada.
-          </p>
-        </div>
-        <div class="proof-list" aria-label="Situações atendidas">
-          <div>
-            <strong>Mensagens e dispositivos móveis</strong>
-            <span>WhatsApp, conversas, anexos, contexto, extrações e preservação técnica.</span>
-          </div>
-          <div>
-            <strong>Assinaturas e documentos</strong>
-            <span>Grafotécnica, documentoscopia, rasuras, adulterações e autenticidade.</span>
-          </div>
-          <div>
-            <strong>Contratos digitais</strong>
-            <span>Termos de aceite, assinatura eletrônica, biometria, IP e geolocalização.</span>
-          </div>
-          <div>
-            <strong>Logs, metadados e auditoria</strong>
-            <span>Eventos de sistemas, registros eletrônicos, trilhas e cadeia de custódia.</span>
-          </div>
-        </div>
-      </section>
+.primary-color { color: var(--mira-primary); }
+.primary-bg { background: var(--mira-primary); }
 
-      <section class="section lawyers" id="advogados">
-        <div class="lawyers-content">
-          <p class="section-kicker">Para advogados e profissionais do Direito</p>
-          <h2>Assistência técnica antes, durante ou após a perícia judicial.</h2>
-          <p>
-            Quando a controvérsia envolve tecnologia, assinatura, documento ou registro
-            eletrônico, a assistência técnica ajuda a formular quesitos, delimitar escopo,
-            identificar fragilidades metodológicas e apresentar conclusões compreensíveis
-            ao juízo.
-          </p>
-          <a class="btn primary" data-whatsapp-link href="https://wa.me/5567992128462?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20inicial%20sobre%20uma%20prova%20digital.">Falar pelo WhatsApp</a>
-        </div>
-        <div class="lawyers-grid">
-          <div>
-            <span>01</span>
-            <strong>Quesitos técnicos</strong>
-            <p>Perguntas objetivas que delimitam os pontos técnicos controvertidos.</p>
-          </div>
-          <div>
-            <span>02</span>
-            <strong>Análise de laudo</strong>
-            <p>Revisão de metodologia, conclusão, anexos, lacunas e inconsistências técnicas.</p>
-          </div>
-          <div>
-            <span>03</span>
-            <strong>Impugnação técnica</strong>
-            <p>Fundamentação técnica para questionar prova incompleta, inconsistente ou mal preservada.</p>
-          </div>
-          <div>
-            <span>04</span>
-            <strong>Parecer para petições</strong>
-            <p>Documento claro para apoiar manifestações, acordos, contestações e recursos.</p>
-          </div>
-        </div>
-      </section>
+.glass-card {
+    background: var(--mira-card-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--mira-card-border);
+    box-shadow: 0 10px 30px var(--mira-glow-soft);
+    transition: all 0.3s ease;
+    border-radius: 0.75rem;
+}
 
-      <section class="section services" id="servicos">
-        <div class="section-heading">
-          <p class="section-kicker">Serviços periciais</p>
-          <h2>Perícia Digital, Grafotécnica e Documentoscopia em linguagem técnica e processual.</h2>
-        </div>
-        <div class="service-grid">
-          <article class="service-card service-card-grafotecnica">
-            <img src="assets/img/grafotecnica-assinatura.webp" alt="Assinaturas manuscritas sob análise grafotécnica" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">01</span>
-              <h3>Perícia Grafotécnica</h3>
-              <p>Análise de assinaturas, padrões gráficos, divergências, autenticidade e compatibilidade técnica entre documentos.</p>
-            </div>
-          </article>
-          <article class="service-card service-card-documentoscopia">
-            <img src="assets/img/documentoscopia-documentos.webp" alt="Documento analisado com lupa para verificação documentoscópica" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">02</span>
-              <h3>Documentoscopia</h3>
-              <p>Verificação de rasuras, adulterações, elementos de segurança, impressões, assinaturas e documentos questionados.</p>
-            </div>
-          </article>
-          <article class="service-card service-card-featured feature-contracts">
-            <img src="assets/img/contratos-digitais-auditoria.webp" alt="Contrato eletrônico com trilha de auditoria e metadados em tela" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">03</span>
-              <h3>Contratos digitais</h3>
-              <p>Análise técnica de termos de aceite, assinatura eletrônica, autenticação, logs, metadados e documentos eletrônicos.</p>
-            </div>
-          </article>
-          <article class="service-card service-card-featured feature-digital">
-            <img src="assets/img/pericia-digital-laboratorio.webp" alt="Laboratório de perícia digital com estação de análise, mídias preservadas e evidências eletrônicas" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">04</span>
-              <h3>Perícia Digital</h3>
-              <p>Tratamento e análise de evidências em computadores, celulares, arquivos, sistemas, redes e ambientes conectados.</p>
-            </div>
-          </article>
-          <article class="service-card service-card-featured feature-mobile">
-            <img src="assets/img/whatsapp-mobile-forense.webp" alt="Smartphone conectado a computador para análise técnica de mensagens" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">05</span>
-              <h3>WhatsApp e dispositivos móveis</h3>
-              <p>Análise de conversas, anexos, contexto, extrações, indícios de edição e preservação de evidências mobile.</p>
-            </div>
-          </article>
-          <article class="service-card service-card-logs">
-            <img src="assets/img/ip-geolocalizacao-logs.webp" alt="Tela com logs, endereços IP e mapa técnico de geolocalização" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">06</span>
-              <h3>IP, geolocalização e logs</h3>
-              <p>Análise de registros de acesso, eventos, metadados, autenticação e trilhas de auditoria.</p>
-            </div>
-          </article>
-          <article class="service-card service-card-biometria">
-            <img src="assets/img/biometria-facial-selfie.webp" alt="Painel técnico de validação biométrica facial sem identificação real" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">07</span>
-              <h3>Biometria facial/selfie</h3>
-              <p>Avaliação de validação facial, prova de vida, vínculo com contrato eletrônico e registros técnicos de autenticação.</p>
-            </div>
-          </article>
-          <article class="service-card service-card-assistencia">
-            <img src="assets/img/assistencia-tecnica-judicial.webp" alt="Advogados e assistente técnico analisando evidências e autos do processo" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">08</span>
-              <h3>Assistência técnica judicial</h3>
-              <p>Atuação junto a advogados com análise dos autos, quesitos, revisão de laudo oficial e apoio ao contraditório.</p>
-            </div>
-          </article>
-          <article class="service-card service-card-viabilidade">
-            <img src="assets/img/parecer-viabilidade-pericial.webp" alt="Mesa de análise técnica preliminar com evidências, relatório e indicadores de risco" loading="lazy" decoding="async" />
-            <div class="service-card-body">
-              <span class="icon">09</span>
-              <h3>Parecer de viabilidade</h3>
-              <p>Análise preliminar para avaliar escopo, riscos, preservação da prova e pertinência de uma perícia completa.</p>
-            </div>
-          </article>
-        </div>
-      </section>
+.glass-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px var(--mira-glow-strong);
+}
 
-      <section class="section investigation" id="investigacao">
-        <div class="section-heading">
-          <p class="section-kicker">Investigação digital, fraudes e incidentes</p>
-          <h2>Golpes, celulares, redes sociais e ataques a sistemas exigem preservação rápida e método.</h2>
-        </div>
-        <div class="investigation-grid">
-          <article>
-            <span>10</span>
-            <h3>Forense mobile e extração</h3>
-            <p>Extração forense e análise de celulares Android e iOS, com registro de hash, cadeia de custódia e relatório reprodutível.</p>
-          </article>
-          <article>
-            <span>11</span>
-            <h3>Redes sociais</h3>
-            <p>Preservação e análise de perfis, publicações, mensagens e mídias, com contexto, data e origem documentados.</p>
-          </article>
-          <article>
-            <span>12</span>
-            <h3>Fraudes e golpes digitais</h3>
-            <p>Análise técnica de golpes como falso advogado, falso gerente e falsa central: mensagens, números, links, comprovantes e registros.</p>
-          </article>
-          <article>
-            <span>13</span>
-            <h3>Ataques e incidentes web</h3>
-            <p>Coleta forense e investigação de invasões, alterações indevidas e vazamentos em sites e sistemas, a partir de logs e evidências do servidor.</p>
-          </article>
-          <article>
-            <span>14</span>
-            <h3>Cloud e AWS</h3>
-            <p>Análise de registros de auditoria, acessos, configurações e eventos em ambientes de nuvem, com preservação das evidências.</p>
-          </article>
-          <article>
-            <span>15</span>
-            <h3>Cadeia de custódia</h3>
-            <p>Orientação e documentação da coleta, do armazenamento e da transferência das evidências, para que possam ser verificadas depois.</p>
-          </article>
-        </div>
-        <p class="investigation-note">
-          Vítima de golpe? Registre boletim de ocorrência, avise o banco imediatamente e preserve
-          o celular e as conversas. A perícia documenta e analisa as evidências; não substitui a
-          investigação policial nem garante a recuperação de valores.
-        </p>
-      </section>
+.icon-hero {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    background: var(--mira-icon-bg);
+    border: 1px solid var(--mira-icon-border);
+}
 
-      <section class="section banking" id="contratacoes">
-        <div class="banking-media">
-          <img src="assets/img/contratos-digitais-auditoria.webp" alt="Contrato eletrônico com eventos de autenticação e trilha de auditoria" loading="lazy" decoding="async" />
-        </div>
-        <div class="banking-content">
-          <p class="section-kicker">Contratações bancárias digitais</p>
-          <h2>Análise técnica de contratos eletrônicos, aceite digital e autenticação.</h2>
-          <p>
-            Atuação técnica na análise de contratos eletrônicos, empréstimos consignados,
-            cartões consignados, RMC/RCC, termos de adesão, assinatura eletrônica,
-            biometria facial, IP, geolocalização, dispositivo utilizado, comprovantes de
-            liberação de crédito e trilhas de auditoria.
-          </p>
-          <p>
-            A análise pode abranger contratações bancárias digitais, termos de aceite,
-            registros de autenticação, logs, metadados, documentos eletrônicos, biometria
-            facial/selfie, IP, geolocalização e dispositivo utilizado.
-          </p>
-        </div>
-      </section>
+.attribute-pill {
+    background: var(--mira-pill-bg);
+    border: 1px solid var(--mira-pill-border);
+    transition: all 0.25s ease;
+    border-radius: 9999px;
+}
 
-      <section class="section method">
-        <div class="section-heading">
-          <p class="section-kicker">Como funciona</p>
-          <h2>Um caminho objetivo para compreender a força técnica da prova.</h2>
-        </div>
-        <div class="method-steps">
-          <div>
-            <span>1</span>
-            <h3>Análise preliminar</h3>
-            <p>São avaliados o caso, a urgência processual e os materiais disponíveis.</p>
-          </div>
-          <div>
-            <span>2</span>
-            <h3>Delimitação do escopo</h3>
-            <p>Definição de pontos controvertidos, riscos, quesitos e documentos necessários.</p>
-          </div>
-          <div>
-            <span>3</span>
-            <h3>Laudo ou parecer</h3>
-            <p>Entrega organizada com linguagem técnica clara, anexos e fundamentação.</p>
-          </div>
-          <div>
-            <span>4</span>
-            <h3>Suporte processual</h3>
-            <p>Apoio para esclarecimentos, manifestações, impugnações e novas diligências.</p>
-          </div>
-        </div>
-      </section>
+.attribute-pill:hover {
+    background: var(--mira-icon-bg);
+    border-color: var(--mira-icon-border);
+    transform: translateY(-3px);
+}
 
-      <section class="section triage" aria-label="Antes do primeiro contato">
-        <div class="triage-box">
-          <p class="section-kicker">Antes de enviar documentos</p>
-          <h2>No primeiro contato, descreva o caso sem enviar arquivos.</h2>
-          <ul>
-            <li>Informe o tipo de evidência, a fase do processo e o prazo, sem dados de terceiros.</li>
-            <li>Antes de receber material, é verificado se há impedimento ou conflito de interesses.</li>
-            <li>Não envie senhas. Não apague, não edite e não reencaminhe as conversas ou arquivos originais.</li>
-            <li>O envio das evidências é combinado depois, por canal adequado e com registro.</li>
-          </ul>
-        </div>
-      </section>
+/* Palco de animação D3 — tamanho padrão do canvas */
+.anim-stage {
+    width: 100%;
+    height: clamp(400px, 60vh, 620px);
+    background: radial-gradient(circle at 50% 50%, var(--mira-stage-glow), transparent 70%);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
 
-      <section class="section split" id="sobre">
-        <div class="portrait" aria-hidden="true">
-          <div class="portrait-panel">
-            <span>Perícia</span>
-            <strong>Digital</strong>
-          </div>
-        </div>
-        <div class="split-content">
-          <p class="section-kicker">Sobre</p>
-          <h2>Reginaldo Souza Oliveira, perito em tecnologia e prova documental.</h2>
-          <p>
-            Profissional com atuação nas áreas de Tecnologia da Informação, Segurança
-            Cibernética, Perícia Digital, Grafotécnica e Documentoscopia, com experiência
-            em órgãos públicos, instituições educacionais e atividades judiciais.
-          </p>
-          <p>
-            Cadastrado como perito no TRF3, TJMS e TJSE. Atua também como assistente técnico
-            em todo o Brasil, elaborando pareceres, quesitos e análises técnicas para processos
-            federais e estaduais, além de consultorias e parcerias em perícia e tecnologia da
-            informação.
-          </p>
-          <div class="timeline">
-            <div>
-              <span>2023 - Atual</span>
-              <strong>Analista de Tecnologia da Informação - IFMS</strong>
-              <p>Implantação e gestão de soluções em redes, servidores e segurança.</p>
-            </div>
-            <div>
-              <span>2012 - 2020</span>
-              <strong>Exército Brasileiro - Oficial Técnico Temporário R2</strong>
-              <p>Atuação como analista de tecnologia da informação.</p>
-            </div>
-          </div>
-        </div>
-      </section>
+.anim-stage svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
 
-      <section class="section credentials" id="formacao">
-        <div class="section-heading">
-          <p class="section-kicker">Formação</p>
-          <h2>Base acadêmica alinhada à atuação pericial digital e documental.</h2>
-        </div>
-        <div class="columns">
-          <div>
-            <h3>Mini currículo</h3>
-            <p>
-              Graduado em Redes de Computadores, com pós-graduações em Computação
-              Forense e Perícia Digital, Perícia em Imagens e Documentos Digitais,
-              Gestão de Tecnologia da Informação e Redes de Computadores.
-            </p>
-          </div>
-          <div>
-            <h3>Aperfeiçoamento técnico</h3>
-            <ul>
-              <li>Perícia grafotécnica</li>
-              <li>Perícia judicial e elaboração de laudos</li>
-              <li>Formação de perito judicial</li>
-              <li>Documentoscopia e grafoscopia</li>
-              <li>Perícia Digital</li>
-              <li>Segurança da informação</li>
-            </ul>
-          </div>
-        </div>
-      </section>
+.replay-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 10;
+    background: var(--mira-pill-bg);
+    border: 1px solid var(--mira-pill-border);
+    color: var(--mira-text-soft);
+    border-radius: 9999px;
+    padding: 6px 14px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
 
-      <section class="section legal-scope">
-        <div>
-          <p class="section-kicker">Conformidade</p>
-          <h2>Atuação técnica dentro dos limites legais, processuais e éticos.</h2>
-          <p>
-            A atuação técnica observa limites legais, cadeia de custódia, preservação de
-            evidências e boas práticas periciais. Não são realizados acessos clandestinos,
-            invasões, quebras indevidas de senha ou qualquer procedimento sem autorização
-            legítima.
-          </p>
-        </div>
-      </section>
+.replay-btn:hover {
+    background: var(--mira-icon-bg);
+    color: var(--mira-primary);
+}
 
-      <section class="section faq">
-        <div class="section-heading">
-          <p class="section-kicker">Dúvidas frequentes</p>
-          <h2>Respostas rápidas para orientar a decisão técnica.</h2>
-        </div>
-        <div class="faq-list">
-          <details>
-            <summary>Atende advogados e escritórios como assistente técnico?</summary>
-            <p>Sim. A atuação pode incluir análise dos autos, elaboração de quesitos, parecer técnico, revisão de laudo e apoio para manifestação ou impugnação.</p>
-          </details>
-          <details>
-            <summary>É possível analisar mensagens de WhatsApp ou prints?</summary>
-            <p>Sim, desde que sejam avaliados o material disponível, a forma de obtenção, o contexto e os elementos técnicos que possam confirmar ou fragilizar a evidência.</p>
-          </details>
-          <details>
-            <summary>Também realiza perícia em assinatura e documento físico?</summary>
-            <p>Sim. A atuação inclui Perícia Grafotécnica, Documentoscopia, análise de assinaturas, rasuras, adulterações e documentos questionados.</p>
-          </details>
-          <details>
-            <summary>Fui vítima de golpe do falso advogado ou do falso gerente. O que fazer?</summary>
-            <p>Registre boletim de ocorrência, avise o banco imediatamente e preserve o celular, as conversas, os números, os links e os comprovantes. A perícia pode documentar e analisar esse material para o processo, mas não substitui a investigação policial nem garante a recuperação de valores.</p>
-          </details>
-          <details>
-            <summary>Atende fora de Mato Grosso do Sul?</summary>
-            <p>Sim. A assistência técnica e a consultoria atendem todo o Brasil, com análise remota sempre que a natureza da evidência permitir. A atuação como perito do juízo segue a nomeação nos tribunais em que há cadastro.</p>
-          </details>
-          <details>
-            <summary>Pode ser perito do juízo e assistente técnico no mesmo processo?</summary>
-            <p>Não. São papéis diferentes. Nos processos em que atua como perito do juízo, não presta assistência técnica a nenhuma das partes.</p>
-          </details>
-          <details>
-            <summary>Analisa contratos bancários digitais?</summary>
-            <p>Sim. A análise pode envolver assinatura eletrônica, biometria facial/selfie, IP, geolocalização, dispositivo utilizado, termos de aceite, logs, metadados e trilha de auditoria.</p>
-          </details>
-        </div>
-      </section>
+.text-soft { color: var(--mira-text-soft); }
+.text-softer { color: var(--mira-text-softer); }
 
-      <section class="contact-band" id="contato">
-        <div>
-          <p class="section-kicker">Contato</p>
-          <h2>Descreva o caso para uma orientação inicial sobre a prova técnica.</h2>
-          <p>
-            Atendimento em Campo Grande/MS, com disponibilidade para atuação em todo
-            o território nacional. WhatsApp: (67) 99212-8462.
-          </p>
-        </div>
-        <div class="contact-actions">
-          <a class="btn primary" data-whatsapp-link href="https://wa.me/5567992128462?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20inicial%20sobre%20uma%20prova%20digital.">Falar pelo WhatsApp</a>
-          <a class="btn light" href="mailto:reginaldoperitodigital@gmail.com">Enviar e-mail</a>
-          <div class="whatsapp-qr">
-            <img src="assets/img/whatsapp-qrcode.svg" alt="QR Code para abrir conversa no WhatsApp pelo celular" loading="lazy" decoding="async" />
-            <div>
-              <strong>Abra pelo celular</strong>
-              <span>Escaneie o QR Code para iniciar a conversa no WhatsApp.</span>
-            </div>
-          </div>
-          <a class="text-link" href="https://www.instagram.com/reginaldoperitodigital/" target="_blank" rel="noreferrer">Instagram @reginaldoperitodigital</a>
-          <a class="text-link" href="https://lattes.cnpq.br/5627968576326244" target="_blank" rel="noreferrer">Currículo Lattes</a>
-          <a class="text-link" href="https://www.linkedin.com/in/reginaldo-souza-oliveira-perito" target="_blank" rel="noreferrer">LinkedIn</a>
-        </div>
-      </section>
-    </main>
+@keyframes mira-pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.08); opacity: 0.85; }
+}
 
-    <footer class="footer">
-      <span>© 2026 Reginaldo Souza Oliveira · Campo Grande/MS</span>
-      <nav aria-label="Links de contato no rodapé">
-        <a data-whatsapp-link href="https://wa.me/5567992128462?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20inicial%20sobre%20uma%20prova%20digital.">WhatsApp</a>
-        <a href="mailto:reginaldoperitodigital@gmail.com">E-mail</a>
-        <a href="https://www.linkedin.com/in/reginaldo-souza-oliveira-perito" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="https://lattes.cnpq.br/5627968576326244" target="_blank" rel="noreferrer">Currículo Lattes</a>
-        <a href="https://www.instagram.com/reginaldoperitodigital/" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="privacidade.html">Privacidade</a>
-      </nav>
-    </footer>
+@keyframes mira-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
 
-    <div class="floating-qr" aria-label="QR Code para abrir conversa no WhatsApp pelo celular">
-      <img src="assets/img/whatsapp-qrcode.svg" alt="QR Code do WhatsApp (67) 99212-8462" loading="lazy" decoding="async" />
-      <span>Escaneie para abrir no celular</span>
-    </div>
+@keyframes mira-gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
 
-    <a class="floating-whatsapp" data-whatsapp-link href="https://wa.me/5567992128462?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20inicial%20sobre%20uma%20prova%20digital." aria-label="Falar pelo WhatsApp" title="Falar pelo WhatsApp">
-      <svg aria-hidden="true" viewBox="0 0 32 32" focusable="false">
-        <path d="M16 3.5A12.4 12.4 0 0 0 5.6 22.7L4 28l5.5-1.5A12.4 12.4 0 1 0 16 3.5Zm0 2.3a10.1 10.1 0 0 1 0 20.2 10 10 0 0 1-5.2-1.4l-.4-.2-3.1.8.9-3-.3-.5A10.1 10.1 0 0 1 16 5.8Zm-4.1 5.1c-.3 0-.8.1-1.1.5-.4.4-1.4 1.4-1.4 3.3s1.4 3.8 1.6 4.1c.2.3 2.8 4.4 6.9 5.9 3.4 1.3 4.1.8 4.8.8.7-.1 2.2-.9 2.6-1.8.3-.9.3-1.7.2-1.9-.1-.2-.4-.3-.8-.5l-2.5-1.2c-.4-.1-.7-.2-1 .2-.3.4-1.1 1.3-1.3 1.6-.2.3-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1.1-2-2.4-2.2-2.8-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3.1-.5 0-.7l-1.1-2.6c-.3-.7-.6-.7-.9-.7h-.9Z" />
-      </svg>
-    </a>
+/* @MIRA:THEME:END */
 
-    <script src="script.js?v=20261219"></script>
-  </body>
+        /* Diretriz de titulo da capa (CLAUDE.md): quebra equilibrada so no primeiro slide */
+        body > section:first-of-type h1,
+        body > section:first-of-type h2 { text-wrap: balance; }
+
+        /* === CONTROLES DE SLIDE (passagem card-a-card) === */
+        html { scroll-behavior: smooth; }
+        /* Scroll discreto (padrao Mira): a navegacao e por teclado/botao e o
+           progresso ja aparece na barra do topo; a scrollbar fica quase invisivel. */
+        html { scrollbar-width: thin; scrollbar-color: #2e2e2e #0d0d0d; }
+        ::-webkit-scrollbar { width: 6px; height: 6px; background: #0d0d0d; }
+        ::-webkit-scrollbar-track { background: #0d0d0d; }
+        ::-webkit-scrollbar-thumb { background: #2e2e2e; border-radius: 999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #4a4a4a; }
+        ::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+
+        #mira-progress {
+            position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+            background: linear-gradient(90deg, var(--mira-primary), var(--mira-accent-2), var(--mira-primary));
+            background-size: 200% 100%;
+            animation: mira-shimmer 2s linear infinite;
+            z-index: 9999; transition: width 0.1s linear;
+            box-shadow: 0 0 10px var(--mira-glow-strong);
+        }
+
+        @keyframes mira-shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+
+        #mira-next {
+            position: fixed; bottom: 32px; right: 32px;
+            width: 48px; height: 48px; border-radius: 50%;
+            background: var(--mira-primary); color: var(--mira-bg);
+            display: flex; align-items: center; justify-content: center;
+            cursor: pointer; border: none;
+            opacity: 0; transform: translateY(20px);
+            transition: all 0.3s ease; z-index: 9998;
+            box-shadow: 0 4px 20px var(--mira-glow-strong);
+        }
+        #mira-next.visible { opacity: 1; transform: translateY(0); }
+        #mira-next:hover { transform: translateY(-3px) scale(1.1); }
+    
+/* @MIRA:RESPONSIVE:START */
+/* ============================================================
+   MIRA — responsive.css  (camada de reflow mobile-first)
+   Objetivo: TODO slide 16:9 do Mira vira legível no celular em
+   retrato SEM arquivo mobile separado. O mesmo deck se reorganiza:
+   fontes encolhem, grids empilham, padding reduz, palcos escalam.
+
+   Estratégia: os decks nascem "desktop-first" (classes Tailwind com
+   tamanhos fixos: text-6xl, p-10, ...). Esta camada sobrescreve essas
+   classes abaixo de 640px. Usa !important de propósito — precisa
+   vencer o Tailwind CDN (injetado em runtime) em decks legados sem
+   reescrever o HTML. Os clamps têm teto ~= valor desktop, então em
+   telas largas nada muda; só encolhem no estreito.
+   ============================================================ */
+
+/* Guarda universal contra overflow horizontal (o "print cortado" no zap). */
+html, body { max-width: 100%; overflow-x: hidden; }
+img, svg, video, canvas, iframe, table, pre { max-width: 100%; }
+
+@media (max-width: 640px) {
+
+  /* --- Tipografia fluida: encolhe títulos gigantes no celular --- */
+  .text-9xl { font-size: clamp(3rem, 12vw, 5rem)      !important; line-height: 1.05 !important; }
+  .text-8xl { font-size: clamp(2.75rem, 11vw, 4.5rem) !important; line-height: 1.06 !important; }
+  .text-7xl { font-size: clamp(2.25rem, 10vw, 3.75rem)!important; line-height: 1.08 !important; }
+  .text-6xl { font-size: clamp(2rem, 9vw, 3rem)       !important; line-height: 1.1  !important; }
+  .text-5xl { font-size: clamp(1.75rem, 8vw, 2.5rem)  !important; line-height: 1.12 !important; }
+  .text-4xl { font-size: clamp(1.5rem, 7vw, 2rem)     !important; line-height: 1.15 !important; }
+  .text-3xl { font-size: clamp(1.35rem, 6vw, 1.75rem) !important; line-height: 1.2  !important; }
+  .text-2xl { font-size: clamp(1.2rem, 5vw, 1.5rem)   !important; line-height: 1.25 !important; }
+  .text-xl  { font-size: clamp(1.05rem, 4.5vw, 1.25rem)!important; line-height: 1.3 !important; }
+
+  /* Títulos: quebram entre palavras; só partem uma palavra se ela sozinha
+     estourar a largura. Sem hyphens:auto — em PT ele hifena no meio
+     ("pode-rosas") e fica feio em título de display. */
+  h1, h2, h3 { overflow-wrap: break-word; }
+
+  /* --- Espaçamento: paddings de desktop sufocam o celular --- */
+  .p-12 { padding: 1.25rem !important; }
+  .p-10 { padding: 1.15rem !important; }
+  .p-8  { padding: 1.05rem !important; }
+  .px-12, .px-10 { padding-left: 1.15rem !important; padding-right: 1.15rem !important; }
+  .px-8 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  .py-16 { padding-top: 2.5rem !important; padding-bottom: 2.5rem !important; }
+  .gap-8 { gap: 1rem !important; }
+  .gap-10, .gap-12 { gap: 1.25rem !important; }
+
+  /* --- Layout: seção de slide sempre alcançável pelo topo ---
+     min-h-screen + justify-center clipa o topo quando o conteúdo é
+     maior que a tela. No celular, ancora no topo e deixa rolar. */
+  .min-h-screen {
+    min-height: 100dvh !important;
+    height: auto !important;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+  .min-h-screen.justify-center,
+  .min-h-screen.items-center { justify-content: flex-start !important; }
+
+  /* --- Grids/flex de 2+ colunas empilham (redundante ao md: do
+         Tailwind, mas cobre grids sem breakpoint declarado). --- */
+  .grid-cols-2, .grid-cols-3, .grid-cols-4 { grid-template-columns: 1fr !important; }
+
+  /* --- Palco de animação (D3/SVG/canvas): nunca estoura a largura,
+         mantém proporção e encolhe a altura. --- */
+  .anim-stage {
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    min-height: 0 !important;
+  }
+
+  /* --- Tabelas: fonte menor + rolagem horizontal se precisar. --- */
+  table { font-size: 0.82rem !important; }
+  .overflow-x-auto { -webkit-overflow-scrolling: touch; }
+
+  /* --- Controles flutuantes respeitam a safe-area do iPhone. --- */
+  #mira-next, #next-card {
+    bottom: max(1rem, env(safe-area-inset-bottom)) !important;
+    right: max(1rem, env(safe-area-inset-right)) !important;
+    width: 44px !important; height: 44px !important;
+  }
+}
+/* @MIRA:RESPONSIVE:END */
+
+/* ===== Perito digital: fotos em tela cheia sobre o tema do Mira ===== */
+:root { --pd-alerta: #FF6464; }
+html { background: #000; scroll-behavior: auto; }
+body { background: #000; }
+#pd-fundo, #pd-rede { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; pointer-events: none; }
+#pd-fundo { z-index: 0; } #pd-rede { z-index: 1; }
+body > section { position: relative; z-index: 2; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 64px 90px 74px; }
+.pd-in { width: 100%; max-width: 1240px; }
+.pd-c .pd-in { text-align: center; } .pd-e .pd-in, .pd-d .pd-in { display: flex; flex-direction: column; align-items: flex-start; }
+.pd-e { justify-content: flex-start; } .pd-d { justify-content: flex-end; }
+.pd-e .pd-in, .pd-d .pd-in { width: min(48vw, 680px); }
+.pd-t { font-weight: 900; letter-spacing: -.022em; word-spacing: .06em; line-height: 1.04; margin: 0; font-size: clamp(38px, 4.7vw, 82px); }
+h1.pd-t { font-size: clamp(42px, 6.3vw, 116px); } .pd-e .pd-t, .pd-d .pd-t { font-size: clamp(36px, 4.1vw, 74px); }
+.pd-t .m { display: inline-block; overflow: hidden; vertical-align: top; padding: .06em .05em .14em; margin: -.06em -.05em -.14em; } .pd-t .w { display: inline-block; }
+.pd-sub { color: #cfdbe2; font-size: clamp(17px, 1.45vw, 24px); line-height: 1.5; margin: 22px 0 0; max-width: 780px; } .pd-c .pd-sub { margin-inline: auto; }
+.pd-logo { display: inline-flex; flex-direction: column; align-items: center; margin-bottom: 26px; } .pd-logo b { font-size: clamp(44px, 4.6vw, 76px); font-weight: 300; letter-spacing: .1em; line-height: 1; margin-right: -.1em; } .pd-logo span { color: var(--mira-primary); font-size: clamp(13px, 1.1vw, 18px); letter-spacing: .34em; text-transform: uppercase; margin: 10px -.34em 0 0; }
+.pd-pill { display: inline-block; padding: 10px 22px; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: #d7e3ea; margin-bottom: 24px; backdrop-filter: blur(10px); font-weight: 600; } .pd-capa { }
+#capa .pd-pill { display: table; margin-inline: auto; }
+.pd-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 0; margin-top: 34px; font-size: 15px; color: #c4d2da; } .pd-meta > * { display: inline-flex; align-items: center; gap: 9px; padding: 0 20px; } .pd-meta > * + * { border-left: 1px solid rgba(255,255,255,.28); } .pd-meta svg { width: 17px; }
+.pd-ac { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; } .pd-c .pd-ac { justify-content: center; }
+.pd-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; background: var(--mira-primary); color: #02131a; font-weight: 800; text-decoration: none; box-shadow: 0 0 34px rgba(56,200,240,.35); transition: box-shadow .3s, transform .3s; } .pd-btn svg { width: 20px; color: inherit !important; } .pd-btn:hover { transform: translateY(-2px); box-shadow: 0 0 54px rgba(56,200,240,.6); }
+.pd-btn.o { background: rgba(255,255,255,.06); color: #fff; border: 1px solid rgba(255,255,255,.35); box-shadow: none; backdrop-filter: blur(8px); }
+.pd-in .glass-card { background: rgba(8, 17, 23, .58); border: 1px solid rgba(255,255,255,.13); border-radius: 18px; padding: 22px 24px; backdrop-filter: blur(16px) saturate(1.2); box-shadow: 0 18px 50px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.10); text-align: left; transition: border-color .4s, background .4s; }
+.pd-in .glass-card:hover { transform: none; border-color: rgba(56,200,240,.55); }
+.pd-in .glass-card h3 { font-size: clamp(19px, 1.5vw, 25px); font-weight: 800; margin: 14px 0 8px; } .pd-in .glass-card p, .pd-in .glass-card li { color: #cfdbe2; font-size: clamp(15px, 1.1vw, 18px); line-height: 1.45; } .pd-in ul { margin: 0; padding: 0; list-style: none; } .pd-in li { padding: 6px 0 6px 18px; position: relative; } .pd-in li::before { content: ""; position: absolute; left: 0; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: var(--mira-primary); box-shadow: 0 0 10px var(--mira-primary); } .pd-in li a { text-decoration: underline; color: #fff; }
+.icon-hero svg { width: 24px; height: 24px; }
+.pd-n4, .pd-n3, .pd-n2 { display: grid; gap: 18px; margin-top: 32px; width: 100%; } .pd-n4 { grid-template-columns: repeat(4, 1fr); } .pd-n3 { grid-template-columns: repeat(3, 1fr); } .pd-n2 { grid-template-columns: repeat(2, 1fr); }
+.bk-num { font-size: clamp(48px, 5vw, 88px); font-weight: 900; letter-spacing: -.04em; line-height: 1; color: var(--mira-primary); margin-bottom: 8px; text-shadow: 0 0 34px rgba(56,200,240,.45); font-variant-numeric: tabular-nums; }
+.pd-faixa { margin: 22px 0 0; padding: 15px 22px; border-radius: 12px; background: rgba(56,200,240,.14); border: 1px solid rgba(56,200,240,.38); color: #fff; font-weight: 600; font-size: 16.5px; line-height: 1.4; backdrop-filter: blur(10px); text-align: left; } .pd-faixa.al { background: rgba(255,100,100,.15); border-color: rgba(255,100,100,.5); }
+.pd-palco { margin-top: 32px; } .pd-palco svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pd-e .glass-card, .pd-d .glass-card { width: 100%; } .pd-e > .pd-in > .glass-card, .pd-d > .pd-in > .glass-card { margin-top: 28px; }
+.pd-msg { display: flex; justify-content: flex-end; } .pd-msg span { background: #0b5c4b; color: #fff; padding: 11px 16px; border-radius: 14px 14px 3px 14px; font-size: 18px; font-weight: 500; }
+#hash { display: grid; grid-template-columns: repeat(16, 1fr); gap: 4px; margin: 18px 0 14px; } #hash i { font: 700 clamp(12px, 1.05vw, 18px)/1 Inter, sans-serif; text-align: center; padding: .5em 0; border-radius: 5px; background: rgba(255,255,255,.07); color: #dbe8ef; transition: background .3s, color .3s; } #hash i.x { background: rgba(255,100,100,.22); color: #ffb3b3; } #hash-st b { color: var(--mira-primary); } #hash-st b.a { color: #ff9c9c; }
+.pd-trilha > div { display: grid; grid-template-columns: 26px 150px 1fr; align-items: center; gap: 14px; padding: 10px 12px; border-radius: 10px; color: #cfdbe2; font-size: 16px; transition: background .5s, box-shadow .5s; } .pd-trilha b { color: #fff; font-size: 17px; } .pd-trilha svg { width: 22px; } .pd-trilha > .on { background: rgba(56,200,240,.17); box-shadow: inset 3px 0 0 var(--mira-primary); }
+.pd-lista { display: grid; gap: 12px; margin-top: 26px; width: 100%; } .pd-in .pd-lista .glass-card { display: flex; align-items: center; gap: 18px; padding: 15px 20px; } .pd-lista svg { width: 28px; height: 28px; flex: none; } .pd-lista b { display: block; font-size: 19px; font-weight: 800; } .pd-lista span { color: #cfdbe2; font-size: 16px; } .pd-in .pd-lista .on { border-color: var(--mira-primary); background: rgba(56,200,240,.17); }
+.pd-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; } .pd-pills span { padding: 9px 18px; font-size: 16px; font-weight: 600; background: rgba(8,17,23,.6); border-color: rgba(56,200,240,.4); } .pd-dica { display: flex; gap: 10px; align-items: center; margin-top: 26px; color: #cfdbe2; font-size: 16px; } .pd-dica svg { width: 20px; }
+#eventos > div { display: grid; grid-template-columns: 56px 76px 1fr; gap: 12px; padding: 10px 12px; border-radius: 8px; font-size: 17px; font-variant-numeric: tabular-nums; opacity: 0; transform: translateX(-14px); transition: .4s; color: #dbe8ef; } #eventos > .on { opacity: 1; transform: none; } #eventos i { font-style: normal; color: var(--mira-primary); font-weight: 700; } #eventos .x { background: rgba(255,100,100,.18); color: #ffb3b3; font-weight: 700; } #eventos .x i { color: #ff9c9c; } .pd-in .glass-card .pd-nota { font-size: 14.5px; margin-top: 12px; }
+.pd-linha { margin-top: 30px; } .pd-linha > div { position: relative; height: 52px; border-radius: 10px; background: rgba(255,255,255,.06); } .pd-linha > div + div { margin-top: 10px; } .pd-linha i { position: absolute; inset-block: 0; display: flex; align-items: center; gap: 10px; padding: 0 16px; border-radius: 10px; background: linear-gradient(90deg, rgba(56,200,240,.55), rgba(56,200,240,.28)); font-style: normal; font-size: 16px; white-space: nowrap; } .pd-linha b { font-weight: 800; }
+.pd-cont { display: inline-flex; align-items: center; gap: 32px; margin-top: 32px; text-align: left; } .pd-cont img { width: 168px; background: #fff; border-radius: 16px; padding: 12px; } .pd-cont .g { font-size: clamp(28px, 2.9vw, 48px); font-weight: 900; letter-spacing: -.02em; line-height: 1.1; } .pd-cont p { font-size: 18px; } .pd-c .pd-cont .pd-ac { justify-content: flex-start; margin-top: 20px; }
+/* WhatsApp em verde e redes com ícones */
+.pd-btn.wa { background: #25D366; color: #04140b; box-shadow: 0 0 34px rgba(37,211,102,.38); } .pd-btn.wa:hover { box-shadow: 0 0 56px rgba(37,211,102,.65); } .mk { width: 22px; height: 22px; flex: none; }
+.pd-cont img { background: #25D366; padding: 14px; border-radius: 20px; }
+.pd-redes { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; } section .pd-redes { justify-content: center; margin-top: 30px; }
+.pd-rs { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 34px; height: 34px; border-radius: 10px; color: #fff; text-decoration: none; transition: transform .25s, box-shadow .25s; } .pd-rs .mk { width: 18px; height: 18px; } .pd-rs:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(0,0,0,.6); }
+section .pd-redes .pd-rs { width: auto; height: 46px; padding: 0 20px; border-radius: 999px; font-weight: 700; font-size: 16px; } section .pd-redes .mk, section .pd-redes svg { width: 20px; height: 20px; color: #fff !important; }
+.pd-rs.li { background: #0A66C2; } .pd-rs.in { background: linear-gradient(45deg, #c13584, #833ab4 70%, #5851db); } .pd-rs.gm { background: #C5221F; } .pd-rs.lt { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35); }
+.pd-cont .em { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+#pd-zap { position: fixed; z-index: 9000; right: 22px; bottom: 86px; width: 144px; padding: 14px 14px 11px; border-radius: 20px; background: #25D366; color: #04140b; text-decoration: none; box-shadow: 0 14px 44px rgba(37,211,102,.34); transition: opacity .35s, transform .35s, box-shadow .3s; } #pd-zap img { display: block; width: 116px; height: 116px; background: #fff; border-radius: 10px; padding: 0; } #pd-zap b { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 16px; font-weight: 800; padding-top: 9px; white-space: nowrap; } #pd-zap .mk { width: 20px; height: 20px; } #pd-zap:hover { box-shadow: 0 14px 60px rgba(37,211,102,.7); }
+body[data-lado="d"] #pd-zap { right: auto; left: 24px; bottom: 74px; } body[data-fim="1"] #pd-zap { opacity: 0; pointer-events: none; visibility: hidden; }
+@media (min-width: 900px) { .pd-c .pd-in { max-width: min(1240px, calc(100vw - 370px)); } }
+/* interface fixa */
+#mira-progress { background: var(--mira-primary); transition: width .9s cubic-bezier(.7,0,.2,1); } #mira-next { bottom: 22px; right: 22px; } #mira-next.fim svg { transform: rotate(180deg); }
+#bk-footer { position: fixed; z-index: 9000; left: 24px; bottom: 20px; display: flex; align-items: center; gap: 14px; font-size: 13px; color: #b9c9d2; } #bk-footer b { color: #fff; font-weight: 400; letter-spacing: .1em; font-size: 17px; } #bk-footer button { background: none; border: 0; color: #b9c9d2; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 8px; }
+.bk-pgnum { position: absolute; top: 20px; right: 24px; font-size: 14px; font-weight: 700; color: var(--mira-primary); background: rgba(8,17,23,.6); border: 1px solid rgba(56,200,240,.35); border-radius: 999px; padding: 6px 13px; } .bk-pgnum span { color: #b9c9d2; font-weight: 500; }
+#pd-pontos { position: fixed; z-index: 9000; right: 22px; top: calc(50% - 90px); transform: translateY(-50%); display: flex; flex-direction: column; } #pd-pontos button { position: relative; width: 28px; height: 25px; border: 0; background: none; cursor: pointer; } #pd-pontos button::before { content: ""; position: absolute; left: 10px; top: 9px; width: 7px; height: 7px; border-radius: 9px; background: rgba(255,255,255,.42); transition: .35s; } #pd-pontos [aria-current]::before { height: 20px; top: 2px; background: var(--mira-primary); box-shadow: 0 0 14px var(--mira-primary); } #pd-pontos span { position: absolute; right: 32px; top: 0; white-space: nowrap; font-size: 14px; background: rgba(4,9,13,.9); color: #fff; padding: 3px 11px; border-radius: 8px; opacity: 0; pointer-events: none; transition: .2s; } #pd-pontos button:hover span, #pd-pontos button:focus-visible span { opacity: 1; }
+a:focus-visible, button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+/* entrada e saída do conteúdo */
+.r, .pd-t .w { opacity: 0; } .vista .r, .vista .pd-t .w { opacity: 1; }
+.ativa .pd-t .w { animation: pd-pal .95s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(.12s + var(--i) * 65ms); } .ativa .r { animation: pd-ent .85s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(.10s + var(--i) * 75ms); }
+.sai .pd-in { animation: pd-sai .33s cubic-bezier(.6,0,.9,.4) both; }
+@keyframes pd-pal { from { transform: translateY(112%) rotate(7deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes pd-ent { from { transform: translateY(38px) scale(.96); opacity: 0; filter: blur(12px); } to { transform: none; opacity: 1; filter: none; } }
+@keyframes pd-sai { to { transform: scale(1.05); opacity: 0; filter: blur(14px); } }
+@media (min-width: 900px) and (max-height: 830px) { body > section { padding-block: 48px 62px; } .pd-t { font-size: clamp(34px, 3.9vw, 56px); } h1.pd-t { font-size: clamp(40px, 5.6vw, 76px); } .pd-e .pd-t, .pd-d .pd-t { font-size: clamp(32px, 3.6vw, 50px); } .pd-sub { margin-top: 14px; font-size: 17px; } .pd-logo { margin-bottom: 18px; } .pd-pill { margin-bottom: 18px; } .pd-meta { margin-top: 24px; } .pd-n4, .pd-n3, .pd-n2, .pd-lista { margin-top: 18px; gap: 12px; } .pd-in .glass-card { padding: 15px 18px; } .pd-in li { padding-block: 3px; } .pd-in li::before { top: 11px; } .pd-in .glass-card h3 { margin: 9px 0 5px; } .icon-hero { width: 40px; height: 40px; } .pd-faixa { margin-top: 14px; padding: 11px 18px; font-size: 15.5px; } .pd-palco, .pd-linha { margin-top: 18px; } .pd-trilha > div { padding-block: 7px; } }
+@media (max-width: 899px) { #pd-zap, body[data-lado="d"] #pd-zap { left: auto; right: 20px; bottom: 84px; width: 52px; height: 52px; border-radius: 50%; padding: 0; display: grid; place-items: center; } #pd-zap img, #pd-zap b span { display: none; } #pd-zap b { padding: 0; } #pd-zap .mk { width: 28px; height: 28px; } #bk-footer .pd-redes { gap: 8px; } body > section { padding: 60px 20px 90px; } .com-foto { padding-top: 40svh !important; align-items: flex-start !important; } #capa { padding-top: 30svh !important; } .pd-e .pd-in, .pd-d .pd-in { width: 100%; } .pd-t, .pd-e .pd-t, .pd-d .pd-t { font-size: 37px; } h1.pd-t { font-size: 43px; } .pd-n4 { grid-template-columns: 1fr 1fr; gap: 12px; } .pd-n3, .pd-n2 { grid-template-columns: 1fr; } .pd-in .glass-card { padding: 17px; } #pd-pontos { display: none; } .pd-meta { flex-direction: column; align-items: center; } .pd-meta > * + * { border: 0; } .pd-cont { flex-direction: column; gap: 18px; text-align: center; } .pd-cont img { width: 140px; } .pd-c .pd-cont .pd-ac { justify-content: center; } #hash { grid-template-columns: repeat(16, 1fr); gap: 2px; } #hash i { font-size: 11.5px; } .pd-trilha > div { grid-template-columns: 24px 1fr; } .pd-trilha span { grid-column: 2; margin-top: -8px; } .pd-linha > div { height: auto; } .pd-linha i { position: static; width: auto !important; white-space: normal; display: block; padding: 12px 14px; } #bk-footer { left: 0; right: 0; bottom: 0; padding: 26px 16px 12px; background: linear-gradient(transparent, #000 45%); } .pd-in { padding-bottom: 20px; } #bk-footer span { display: none; } .pd-dica { display: none; } .bk-pgnum { top: 12px; right: 12px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+
+<body>
+    <!-- Controles de slide: barra de progresso + botão flutuante "próximo" -->
+    <canvas id="pd-fundo" aria-hidden="true"></canvas>
+    <svg id="pd-rede" aria-hidden="true"></svg>
+    <nav id="pd-pontos" aria-label="Slides"></nav>
+    <div id="bk-footer"><b>RSO</b><span>Reginaldo Souza Oliveira · Perícia digital e documental</span><div class="pd-redes"><a class="pd-rs li" href="https://www.linkedin.com/in/reginaldo-souza-oliveira-perito" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M100.3 448H7.4V148.9h92.9zM53.8 108.1C24.1 108.1 0 83.5 0 53.8c0-14.3 5.7-27.9 15.8-38S39.6 0 53.8 0s27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3M447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z"/></svg></a><a class="pd-rs in" href="https://www.instagram.com/reginaldoperitodigital/" target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388 5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552 1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388 5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912.056-1.28.07-1.69.063-4.948-.006-3.258-.02-3.667-.081-4.947-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123 5.86 5.86 0 0 0-2.128-1.38C19.074.322 18.202.12 16.924.066 15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895 3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228-.06-1.264-.072-1.644-.08-4.848-.006-3.204.006-3.583.061-4.848.05-1.169.246-1.805.408-2.228.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417 1.265-.06 1.644-.072 4.848-.08 3.203-.006 3.583.006 4.85.062 1.168.05 1.804.244 2.227.408.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227.06 1.265.074 1.645.08 4.848.005 3.203-.006 3.583-.061 4.848-.051 1.17-.245 1.805-.408 2.23-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442 1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024 6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16 4 4 0 0 1 8 12.008"/></svg></a><a class="pd-rs gm" href="mailto:reginaldoperitodigital@gmail.com" aria-label="Gmail" title="Gmail"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457"/></svg></a></div><button type="button" id="pd-pausa"></button></div>
+    <a id="pd-zap" href="https://wa.me/5567992128462?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20inicial%20sobre%20uma%20prova%20digital." target="_blank" rel="noreferrer" aria-label="Falar pelo WhatsApp (67) 99212-8462"><img src="assets/img/whatsapp-qrcode.svg" alt=""><b><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg><span>WhatsApp</span></b></a>
+    <div id="mira-progress"></div>
+    <button id="mira-next" aria-label="Próximo slide">
+        <i data-lucide="chevron-down" class="w-6 h-6" id="mira-next-icon"></i>
+    </button>
+
+    <!-- ============ SLIDE 1: CAPA ============ -->
+    <section id="capa" data-nome="Capa" data-foto="hero" data-lado="c" data-corte="1.02,.55,.5" data-trans="2" class="min-h-screen pd-c com-foto "><div class="pd-in">
+<div class="pd-logo r"><b>RSO</b><span>Perícia digital</span></div><p class="attribute-pill pd-pill r">Perícia digital e documental · Todo o Brasil</p><h1 class="pd-t"><span class="l">Prova digital e documental</span><br><span class="l primary-color">analisada com método</span></h1><p class="pd-sub r">Reginaldo Souza Oliveira. WhatsApp e celulares, contratos digitais, golpes, incidentes em sites e nuvem, assinaturas e documentos.</p><div class="pd-ac r"><a class="pd-btn wa" href="https://wa.me/5567992128462?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20inicial%20sobre%20uma%20prova%20digital." target="_blank" rel="noreferrer"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg>Falar sobre o caso no WhatsApp</a><a class="pd-btn o" href="#caminho" data-ir="caminho">Ver como funciona</a></div><div class="pd-meta r"><span><i data-lucide="scale" class="primary-color"></i>Cadastrado no TRF3, TJMS e TJSE</span><span><i data-lucide="shield-check" class="primary-color"></i>Assistência técnica nacional</span><span><i data-lucide="map-pin" class="primary-color"></i>Campo Grande/MS</span></div>
+    </div></section>
+
+    <!-- ============ SLIDE 2: RESUMO ============ -->
+    <section id="resumo" data-nome="Resumo" data-foto="lab" data-lado="c" data-corte="1.05,.45,.45" data-trans="0" class="min-h-screen pd-c com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Análise técnica</span><br><span class="l primary-color">para uso no processo</span></h2><p class="pd-sub r">Laudos, pareceres e consultoria. A análise busca autenticidade, integridade, autoria, contexto e também os limites da prova.</p><div class="pd-n4"><div class="glass-card r"><div class="bk-num" data-count="3">3</div><p>tribunais com cadastro de perito: TRF3, TJMS e TJSE</p></div><div class="glass-card r"><div class="bk-num" data-count="15">15</div><p>frentes de análise, digitais e documentais</p></div><div class="glass-card r"><div class="bk-num" data-count="4">4</div><p>pós-graduações, entre elas Computação Forense</p></div><div class="glass-card r"><div class="bk-num" data-count="8">8</div><p>anos como oficial técnico de TI no Exército</p></div></div>
+    </div></section>
+
+    <!-- ============ SLIDE 3: ATUAÇÃO ============ -->
+    <section id="papeis" data-nome="Atuação" data-foto="" data-lado="c" data-corte="1,.5,.5" data-trans="4" class="min-h-screen pd-c  "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Três papéis,</span><br><span class="l primary-color">nunca misturados</span></h2><div class="pd-n3"><div class="glass-card r"><div class="icon-hero"><i data-lucide="gavel" class="primary-color"></i></div><h3>Perito do juízo</h3><ul><li>Nomeação no TRF3, TJMS e TJSE</li><li>Imparcialidade, como auxiliar da Justiça</li><li>Laudo dirigido ao processo</li></ul></div><div class="glass-card r"><div class="icon-hero"><i data-lucide="users" class="primary-color"></i></div><h3>Assistente técnico</h3><ul><li>Indicado pela parte ou pelo advogado</li><li>Quesitos e acompanhamento da perícia</li><li>Parecer técnico, em todo o Brasil</li></ul></div><div class="glass-card r"><div class="icon-hero"><i data-lucide="handshake" class="primary-color"></i></div><h3>Consultoria e parcerias</h3><ul><li>Escritórios, empresas e peritos</li><li>Preservação de evidências</li><li>Incidentes e análise técnica</li></ul></div></div><p class="pd-faixa al r">Nos processos em que é perito do juízo, não presta assistência técnica a nenhuma das partes.</p>
+    </div></section>
+
+    <!-- ============ SLIDE 4: CAMINHO DA EVIDÊNCIA ============ -->
+    <section id="caminho" data-nome="Caminho da evidência" data-foto="viab" data-lado="c" data-corte="1.05,.4,.55" data-trans="1" class="min-h-screen pd-c com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">O caminho</span><br><span class="l primary-color">da evidência</span></h2><p class="pd-sub r">Do primeiro contato ao suporte nos autos, cada passagem fica registrada.</p><div class="glass-card pd-palco r"><div id="fluxo"></div></div><p class="pd-faixa r">Coleta, armazenamento e transferência documentados, para que outra pessoa possa verificar depois.</p>
+    </div></section>
+
+    <!-- ============ SLIDE 5: WHATSAPP E CELULARES ============ -->
+    <section id="whatsapp" data-nome="WhatsApp e celulares" data-foto="zap" data-lado="d" data-corte="1.05,.36,.5" data-trans="3" class="min-h-screen pd-d com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">WhatsApp</span><br><span class="l primary-color">e celulares</span></h2><p class="pd-sub r">Conversas, anexos, contexto e indícios de edição. Extração forense de Android e iOS, com relatório reprodutível.</p><div class="glass-card r"><div class="pd-msg"><span id="hash-msg"></span></div><div id="hash" aria-hidden="true"></div><p id="hash-st"></p></div>
+    </div></section>
+
+    <!-- ============ SLIDE 6: CONTRATOS DIGITAIS ============ -->
+    <section id="contratos" data-nome="Contratos digitais" data-foto="contrato" data-lado="e" data-corte="1.12,.68,.42" data-trans="4" class="min-h-screen pd-e com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Contratos digitais</span><br><span class="l primary-color">ponta a ponta</span></h2><p class="pd-sub r">Consignados, cartões, RMC/RCC e termos de adesão. Cada registro precisa contar a mesma história.</p><div class="glass-card pd-trilha r" data-ciclo><div><i data-lucide="file-check" class="primary-color"></i><b>Aceite</b><span>termo, versão e horário</span></div><div><i data-lucide="key-round" class="primary-color"></i><b>Autenticação</b><span>assinatura eletrônica e logs</span></div><div><i data-lucide="smartphone" class="primary-color"></i><b>Dispositivo</b><span>aparelho utilizado</span></div><div><i data-lucide="map-pin" class="primary-color"></i><b>IP e local</b><span>endereço e geolocalização</span></div><div><i data-lucide="scan-face" class="primary-color"></i><b>Biometria</b><span>selfie e prova de vida</span></div><div><i data-lucide="banknote" class="primary-color"></i><b>Crédito</b><span>comprovante de liberação</span></div></div>
+    </div></section>
+
+    <!-- ============ SLIDE 7: BIOMETRIA FACIAL ============ -->
+    <section id="biometria" data-nome="Biometria facial" data-foto="bio" data-lado="d" data-corte="1.35,.22,.33" data-trans="0" class="min-h-screen pd-d com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Biometria facial</span><br><span class="l primary-color">e selfie</span></h2><p class="pd-sub r">Validação facial, prova de vida e vínculo com o contrato eletrônico.</p><div class="pd-lista" data-ciclo><div class="glass-card r"><i data-lucide="scan-face" class="primary-color"></i><div><b>A imagem</b><span>qualidade, origem e prova de vida</span></div></div><div class="glass-card r"><i data-lucide="link" class="primary-color"></i><div><b>O vínculo</b><span>relação entre a selfie e o contrato</span></div></div><div class="glass-card r"><i data-lucide="fingerprint" class="primary-color"></i><div><b>O registro</b><span>metadados e autenticação</span></div></div></div>
+    </div></section>
+
+    <!-- ============ SLIDE 8: ASSINATURAS ============ -->
+    <section id="assinaturas" data-nome="Assinaturas" data-foto="graf" data-lado="d" data-corte="1.5,.36,.70" data-trans="3" data-lupa=".23,.38" class="min-h-screen pd-d com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Grafotécnica:</span><br><span class="l primary-color">o gesto deixa rastro</span></h2><p class="pd-sub r">Assinaturas, padrões gráficos, divergências e autenticidade, comparados com padrões conhecidos.</p><div class="pd-pills r"><span class="attribute-pill">Assinaturas</span><span class="attribute-pill">Padrões gráficos</span><span class="attribute-pill">Divergências</span></div><p class="pd-dica r"><i data-lucide="search" class="primary-color"></i>Mova o mouse: a lupa acompanha.</p>
+    </div></section>
+
+    <!-- ============ SLIDE 9: DOCUMENTOS ============ -->
+    <section id="documentos" data-nome="Documentos" data-foto="doc" data-lado="e" data-corte="1.1,.62,.6" data-trans="2" class="min-h-screen pd-e com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Documentoscopia:</span><br><span class="l primary-color">o papel também fala</span></h2><p class="pd-sub r">Rasuras, adulterações, impressões e elementos de segurança em documentos questionados.</p><div class="pd-pills r"><span class="attribute-pill">Rasuras</span><span class="attribute-pill">Adulterações</span><span class="attribute-pill">Impressões</span><span class="attribute-pill">Elementos de segurança</span></div>
+    </div></section>
+
+    <!-- ============ SLIDE 10: ATAQUES E NUVEM ============ -->
+    <section id="ataques" data-nome="Ataques e nuvem" data-foto="ip" data-lado="e" data-corte="1.12,.62,.42" data-trans="1" class="min-h-screen pd-e com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Ataques, logs</span><br><span class="l primary-color">e nuvem</span></h2><p class="pd-sub r">Invasões, alterações e vazamentos em sites, sistemas e AWS, a partir de logs e trilhas de auditoria.</p><div class="glass-card r"><div id="eventos"><div><i>104</i><b>14:03</b>acesso</div><div><i>105</i><b>14:05</b>login</div><div class="x"><i>106</i><b>--:--</b>registro ausente</div><div><i>107</i><b>14:09</b>envio</div><div><i>108</i><b>14:11</b>saída</div></div><p class="pd-nota">Exemplo ilustrativo. O vão indica uma lacuna; a causa precisa ser examinada.</p></div>
+    </div></section>
+
+    <!-- ============ SLIDE 11: GOLPES DIGITAIS ============ -->
+    <section id="golpes" data-nome="Golpes digitais" data-foto="zap" data-lado="d" data-corte="1.75,.43,.42" data-trans="4" class="min-h-screen pd-d com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Caiu em golpe?</span><br><span class="l primary-color">Aja agora</span></h2><p class="pd-sub r">Falso advogado, falso gerente, falsa central.</p><div class="pd-lista" data-ciclo><div class="glass-card r"><i data-lucide="landmark" class="primary-color"></i><div><b>Avise o banco</b><span>imediatamente</span></div></div><div class="glass-card r"><i data-lucide="siren" class="primary-color"></i><div><b>Registre a ocorrência</b><span>boletim na polícia</span></div></div><div class="glass-card r"><i data-lucide="smartphone" class="primary-color"></i><div><b>Preserve o celular</b><span>não apague, não edite, não reencaminhe</span></div></div><div class="glass-card r"><i data-lucide="folder-lock" class="primary-color"></i><div><b>Guarde o material</b><span>conversas, números, links e comprovantes</span></div></div></div><p class="pd-faixa al r">A perícia não substitui a investigação policial nem garante a recuperação de valores.</p>
+    </div></section>
+
+    <!-- ============ SLIDE 12: PARA ADVOGADOS ============ -->
+    <section id="advogados" data-nome="Para advogados" data-foto="adv" data-lado="e" data-corte="1.12,.62,.45" data-trans="2" class="min-h-screen pd-e com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Para advogados:</span><br><span class="l primary-color">antes, durante e depois</span></h2><div class="pd-n2"><div class="glass-card r"><div class="icon-hero"><i data-lucide="list-checks" class="primary-color"></i></div><h3>Quesitos técnicos</h3><p>Delimitam os pontos controvertidos.</p></div><div class="glass-card r"><div class="icon-hero"><i data-lucide="file-search" class="primary-color"></i></div><h3>Análise de laudo</h3><p>Metodologia, conclusão, anexos e lacunas.</p></div><div class="glass-card r"><div class="icon-hero"><i data-lucide="shield-alert" class="primary-color"></i></div><h3>Impugnação técnica</h3><p>Prova incompleta ou mal preservada.</p></div><div class="glass-card r"><div class="icon-hero"><i data-lucide="file-text" class="primary-color"></i></div><h3>Parecer</h3><p>Para manifestações, acordos e recursos.</p></div></div>
+    </div></section>
+
+    <!-- ============ SLIDE 13: SERVIÇOS ============ -->
+    <section id="servicos" data-nome="Serviços" data-foto="" data-lado="c" data-corte="1,.5,.5" data-trans="0" class="min-h-screen pd-c  "><div class="pd-in">
+<h2 class="pd-t"><span class="l">O que pode</span><br><span class="l primary-color">ser periciado</span></h2><div class="pd-n3"><div class="glass-card r"><div class="icon-hero"><i data-lucide="cpu" class="primary-color"></i></div><h3>Evidência digital</h3><ul><li>WhatsApp e celulares</li><li>Forense mobile e extração</li><li>Redes sociais</li><li>Computadores, arquivos e sistemas</li><li>IP, geolocalização e logs</li></ul></div><div class="glass-card r"><div class="icon-hero"><i data-lucide="file-text" class="primary-color"></i></div><h3>Documentos e contratos</h3><ul><li>Grafotécnica</li><li>Documentoscopia</li><li>Contratos digitais</li><li>Biometria facial e selfie</li><li>Cadeia de custódia</li></ul></div><div class="glass-card r"><div class="icon-hero"><i data-lucide="shield-alert" class="primary-color"></i></div><h3>Golpes, ataques e processo</h3><ul><li>Fraudes e golpes digitais</li><li>Ataques e incidentes web</li><li>Cloud e AWS</li><li>Assistência técnica judicial</li><li>Parecer de viabilidade</li></ul></div></div>
+    </div></section>
+
+    <!-- ============ SLIDE 14: TRAJETÓRIA ============ -->
+    <section id="trajetoria" data-nome="Trajetória" data-foto="lab" data-lado="c" data-corte="1.5,.7,.4" data-trans="1" class="min-h-screen pd-c com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Trajetória</span><br><span class="l primary-color">e formação</span></h2><div class="glass-card pd-linha r"><div><i style="left:0;width:55%"><b>Exército Brasileiro</b> 2012 a 2020, oficial técnico temporário de TI</i></div><div><i style="left:62%;width:38%"><b>IFMS</b> desde 2023, analista de TI</i></div></div><div class="pd-n2"><div class="glass-card r"><div class="icon-hero"><i data-lucide="graduation-cap" class="primary-color"></i></div><h3>Graduação e pós</h3><ul><li>Graduação em Redes de Computadores</li><li>Pós em Computação Forense e Perícia Digital</li><li>Pós em Perícia em Imagens e Documentos Digitais</li><li>Pós em Gestão de TI e em Redes de Computadores</li></ul></div><div class="glass-card r"><div class="icon-hero"><i data-lucide="award" class="primary-color"></i></div><h3>Aperfeiçoamento</h3><ul><li>Grafotécnica, documentoscopia e grafoscopia</li><li>Perícia judicial e elaboração de laudos</li><li>Segurança da informação</li><li><a href="https://lattes.cnpq.br/5627968576326244">Currículo Lattes</a></li></ul></div></div>
+    </div></section>
+
+    <!-- ============ SLIDE 15: CONTATO ============ -->
+    <section id="contato" data-nome="Contato" data-foto="hero" data-lado="c" data-corte="1.25,.68,.55" data-trans="3" class="min-h-screen pd-c com-foto "><div class="pd-in">
+<h2 class="pd-t"><span class="l">Descreva o caso,</span><br><span class="l primary-color">sem enviar arquivos</span></h2><p class="pd-sub r">Informe o tipo de evidência, a fase do processo e o prazo. Não envie senhas nem dados de terceiros.</p><div class="pd-cont r"><img src="assets/img/whatsapp-qrcode.svg" alt="QR Code do WhatsApp (67) 99212-8462"><div><p class="g">(67) 99212-8462</p><p class="em"><a class="pd-rs gm" href="mailto:reginaldoperitodigital@gmail.com" aria-label="Gmail" title="Gmail"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457"/></svg></a>reginaldoperitodigital@gmail.com</p><div class="pd-ac"><a class="pd-btn wa" href="https://wa.me/5567992128462?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o%20inicial%20sobre%20uma%20prova%20digital." target="_blank" rel="noreferrer"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg>Falar pelo WhatsApp</a><a class="pd-btn o" href="mailto:reginaldoperitodigital@gmail.com"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457"/></svg>Enviar e-mail</a></div></div></div><div class="pd-redes r"><a class="pd-rs li" href="https://www.linkedin.com/in/reginaldo-souza-oliveira-perito" target="_blank" rel="noreferrer"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M100.3 448H7.4V148.9h92.9zM53.8 108.1C24.1 108.1 0 83.5 0 53.8c0-14.3 5.7-27.9 15.8-38S39.6 0 53.8 0s27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3M447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z"/></svg><span>LinkedIn</span></a><a class="pd-rs in" href="https://www.instagram.com/reginaldoperitodigital/" target="_blank" rel="noreferrer"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388 5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552 1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388 5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912.056-1.28.07-1.69.063-4.948-.006-3.258-.02-3.667-.081-4.947-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123 5.86 5.86 0 0 0-2.128-1.38C19.074.322 18.202.12 16.924.066 15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895 3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228-.06-1.264-.072-1.644-.08-4.848-.006-3.204.006-3.583.061-4.848.05-1.169.246-1.805.408-2.228.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417 1.265-.06 1.644-.072 4.848-.08 3.203-.006 3.583.006 4.85.062 1.168.05 1.804.244 2.227.408.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227.06 1.265.074 1.645.08 4.848.005 3.203-.006 3.583-.061 4.848-.051 1.17-.245 1.805-.408 2.23-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442 1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024 6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16 4 4 0 0 1 8 12.008"/></svg><span>Instagram</span></a><a class="pd-rs gm" href="mailto:reginaldoperitodigital@gmail.com"><svg class="mk" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457"/></svg><span>Gmail</span></a><a class="pd-rs lt" href="https://lattes.cnpq.br/5627968576326244" target="_blank" rel="noreferrer"><i data-lucide="graduation-cap" class="primary-color"></i><span>Lattes</span></a><a class="pd-rs lt" href="privacidade.html"><span>Privacidade</span></a></div>
+    </div></section>
+
+    <script src="assets/img/pd-fotos.js"></script>
+    <script src="assets/js/pd-fundo.js"></script>
+    <script>
+        lucide.createIcons();
+        const QUIETO = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const cssVar = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+        const PRIMARY = cssVar('--mira-primary'), ALERTA = cssVar('--pd-alerta');
+        const secs = Array.from(document.querySelectorAll('body > section'));
+        let parado = QUIETO;
+        const ativo = id => { const s = document.getElementById(id); return s && s.closest('section').classList.contains('ativa') && !parado; };
+
+        // Títulos: cada palavra sobe de dentro de uma máscara. Os demais blocos (.r) entram em cascata.
+        secs.forEach((s, k) => {
+            s.querySelectorAll('.pd-t').forEach(h => { let i = 0; h.querySelectorAll('.l').forEach(l => { l.innerHTML = l.textContent.trim().split(' ').map(w => `<span class="m"><span class="w" style="--i:${i++}">${w}</span></span>`).join(' '); }); });
+            s.querySelectorAll('.r').forEach((e, i) => e.style.setProperty('--i', i + 3));
+            const n = document.createElement('div'); n.className = 'bk-pgnum'; n.innerHTML = `${k + 1}<span> / ${secs.length}</span>`; s.appendChild(n);
+        });
+
+        // ===== Partículas em rede (D3), fixas sobre as fotos =====
+        (function () {
+            const svg = d3.select('#pd-rede'), g = svg.append('g'), N = innerWidth < 700 ? 16 : 34;
+            const ps = d3.range(N).map(() => ({ x: Math.random(), y: Math.random(), vx: (Math.random() - .5) * .00022, vy: (Math.random() - .5) * .0003, r: 1.6 + Math.random() * 2.6, f: Math.random() * 6.3 }));
+            const li = g.append('g').selectAll('line').data(d3.range(26)).join('line').attr('stroke', PRIMARY).attr('stroke-width', 1);
+            const ds = g.append('g').selectAll('circle').data(ps).join('circle').attr('r', d => d.r).attr('fill', PRIMARY);
+            const passo = t => {
+                const W = innerWidth, H = innerHeight;
+                ps.forEach(p => { p.x = (p.x + p.vx + 1) % 1; p.y = (p.y + p.vy + 1) % 1; });
+                ds.attr('cx', d => d.x * W).attr('cy', d => d.y * H).attr('opacity', d => .28 + .22 * Math.sin(t / 1300 + d.f));
+                const pares = []; for (let i = 0; i < N && pares.length < 26; i++) for (let j = i + 1; j < N && pares.length < 26; j++) { const d = Math.hypot((ps[i].x - ps[j].x) * W, (ps[i].y - ps[j].y) * H); if (d < 150) pares.push([ps[i], ps[j], d]); }
+                li.each(function (_, i) { const p = pares[i], e = d3.select(this); if (!p) { e.attr('opacity', 0); return; } e.attr('x1', p[0].x * W).attr('y1', p[0].y * H).attr('x2', p[1].x * W).attr('y2', p[1].y * H).attr('opacity', .26 * (1 - p[2] / 150)); });
+            };
+            passo(0); d3.timer(t => { if (!parado && !document.hidden) passo(t); });
+        })();
+
+        // ===== Contadores =====
+        function contar(s) { s.querySelectorAll('[data-count]').forEach(el => { const f = +el.dataset.count; if (QUIETO) { el.textContent = f; return; } d3.select(el).interrupt().transition().delay(450).duration(1500).ease(d3.easeExpOut).tween('t', () => t => el.textContent = Math.round(f * t)); }); }
+
+        // ===== Fluxo da evidência (D3): o pulso percorre as etapas =====
+        (function () {
+            const box = document.getElementById('fluxo'); const et = [['Contato', 'sem arquivos'], ['Impedimento', 'conflito de interesses'], ['Recebimento', 'com registro'], ['Hash', 'integridade'], ['Análise', 'escopo e método'], ['Laudo', 'ou parecer'], ['Suporte', 'nos autos']];
+            const em = innerWidth < 760, W = em ? 340 : 1100, H = em ? 560 : 190, svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${W} ${H}`);
+            const P = i => em ? [38, 40 + i * 80] : [80 + i * 156.6, 62], a = P(0), b = P(6);
+            svg.append('line').attr('x1', a[0]).attr('y1', a[1]).attr('x2', b[0]).attr('y2', b[1]).attr('stroke', 'rgba(255,255,255,.22)').attr('stroke-width', 3);
+            const feito = svg.append('line').attr('x1', a[0]).attr('y1', a[1]).attr('x2', a[0]).attr('y2', a[1]).attr('stroke', PRIMARY).attr('stroke-width', 4).style('filter', `drop-shadow(0 0 8px ${PRIMARY})`);
+            const n = svg.selectAll('g.n').data(et).join('g').attr('transform', (_, i) => `translate(${P(i)})`);
+            const c = n.append('circle').attr('r', 27).attr('fill', '#04090d').attr('stroke', PRIMARY).attr('stroke-width', 2.5), nu = n.append('text').attr('text-anchor', 'middle').attr('dy', 7).attr('font-size', 20).attr('font-weight', 800).attr('fill', PRIMARY).text((_, i) => i + 1);
+            n.append('text').attr('x', em ? 48 : 0).attr('y', em ? -2 : 62).attr('text-anchor', em ? 'start' : 'middle').attr('font-size', 20).attr('font-weight', 800).attr('fill', '#fff').text(d => d[0]);
+            n.append('text').attr('x', em ? 48 : 0).attr('y', em ? 20 : 87).attr('text-anchor', em ? 'start' : 'middle').attr('font-size', 15).attr('fill', '#c4d2da').text(d => d[1]);
+            const pulso = svg.append('circle').attr('r', 9).attr('fill', '#fff').style('filter', `drop-shadow(0 0 12px ${PRIMARY})`);
+            let t = 0, ant = 0; const des = () => { const k = Math.min(6, t / 1.25), i = Math.floor(k), e = d3.easeCubicInOut(k - i), z = Math.min(6, i + e), q = [a[0] + (b[0] - a[0]) * z / 6, a[1] + (b[1] - a[1]) * z / 6]; pulso.attr('cx', q[0]).attr('cy', q[1]).attr('opacity', t > 8.4 ? 0 : 1); feito.attr('x2', q[0]).attr('y2', q[1]); c.attr('fill', (_, j) => j <= z + .02 ? PRIMARY : '#04090d').attr('r', (_, j) => 27 + 6 * Math.max(0, 1 - Math.abs(z - j) * 4)); nu.attr('fill', (_, j) => j <= z + .02 ? '#04090d' : PRIMARY); };
+            if (QUIETO) t = 7.5; des(); d3.timer(ms => { const dt = Math.min(.1, (ms - ant) / 1000); ant = ms; if (!ativo('fluxo')) return; t = t > 10 ? 0 : t + dt; des(); });
+        })();
+
+        // ===== Hash real (SHA-256): uma vírgula muda, o código inteiro muda =====
+        const sha = (() => { const p = []; for (let k = 2; p.length < 64; k++) if (p.every(x => k % x)) p.push(k); const fr = x => (x - Math.floor(x)) * 2 ** 32 | 0, K = p.map(x => fr(Math.cbrt(x))), H0 = p.slice(0, 8).map(x => fr(Math.sqrt(x))), r = (x, n) => x >>> n | x << 32 - n;
+            return s => { const b = [...new TextEncoder().encode(s)], L = b.length * 8, H = [...H0]; b.push(128); while (b.length % 64 != 56) b.push(0); for (let i = 7; i >= 0; i--) b.push(Math.floor(L / 2 ** (8 * i)) & 255);
+                for (let o = 0; o < b.length; o += 64) { const w = []; for (let i = 0; i < 16; i++) w[i] = b[o + 4 * i] << 24 | b[o + 4 * i + 1] << 16 | b[o + 4 * i + 2] << 8 | b[o + 4 * i + 3]; for (let i = 16; i < 64; i++) { const x = w[i - 15], y = w[i - 2]; w[i] = w[i - 16] + (r(x, 7) ^ r(x, 18) ^ x >>> 3) + w[i - 7] + (r(y, 17) ^ r(y, 19) ^ y >>> 10) | 0; }
+                    let [a, c, d, e, f, g, h, j] = H; for (let i = 0; i < 64; i++) { const t = j + (r(f, 6) ^ r(f, 11) ^ r(f, 25)) + (f & g ^ ~f & h) + K[i] + w[i] | 0, u = (r(a, 2) ^ r(a, 13) ^ r(a, 22)) + (a & c ^ a & d ^ c & d) | 0; j = h; h = g; g = f; f = e + t | 0; e = d; d = c; c = a; a = t + u | 0; } [a, c, d, e, f, g, h, j].forEach((v, i) => H[i] = H[i] + v | 0); }
+                return H.map(v => (v >>> 0).toString(16).padStart(8, '0')).join(''); }; })();
+        (function () {
+            const el = document.getElementById('hash'), msg = document.getElementById('hash-msg'), st = document.getElementById('hash-st'), F = ['Combinado, pago na sexta.', 'Combinado pago na sexta.'], h = F.map(sha); el.innerHTML = '<i></i>'.repeat(64); const cs = [...el.children];
+            const mostra = v => { let n = 0; cs.forEach((c, i) => { const m = v && h[0][i] !== h[1][i]; n += m ? 1 : 0; const p = () => { c.textContent = h[v][i]; c.className = m ? 'x' : ''; }; if (QUIETO) p(); else { let k = 0; const it = setInterval(() => { c.textContent = '0123456789abcdef'[Math.random() * 16 | 0]; if (++k > 4 + i / 8) { clearInterval(it); p(); } }, 40); } }); msg.textContent = F[v]; st.innerHTML = v ? `<b class="a">Sem a vírgula:</b> ${n} de 64 posições mudaram` : '<b>Original:</b> o hash confere'; };
+            let v = 0; mostra(0); setInterval(() => { if (ativo('hash')) { v = 1 - v; mostra(v); } }, 4200);
+        })();
+
+        // ===== Listas que acendem item a item e registro de eventos =====
+        document.querySelectorAll('[data-ciclo]').forEach(b => { const it = [...b.children]; let k = 0; const f = () => it.forEach((e, i) => e.classList.toggle('on', i === k)); f(); if (!b.id) b.id = 'c' + Math.random().toString(36).slice(2); setInterval(() => { if (ativo(b.id)) { k = (k + 1) % it.length; f(); } }, 1500); });
+        (function () { const l = [...document.querySelectorAll('#eventos > div')]; let k = QUIETO ? 99 : 0; const f = () => l.forEach((e, i) => e.classList.toggle('on', i < k)); f(); setInterval(() => { if (ativo('eventos')) { k = k > l.length + 4 ? 0 : k + 1; f(); } }, 750); })();
+
+        // === CONTROLES DE SLIDE: saída do texto, transição da foto, entrada em cascata ===
+        (function () {
+            const progress = document.getElementById('mira-progress'), nextBtn = document.getElementById('mira-next'), nextIcon = document.getElementById('mira-next-icon'), pontos = document.getElementById('pd-pontos');
+            pontos.innerHTML = secs.map((s, i) => `<button type="button" aria-label="Slide ${i + 1}: ${s.dataset.nome}"><span>${s.dataset.nome}</span></button>`).join('');
+            const bts = [...pontos.children]; let at = -1, preso = false;
+            const palco = () => innerWidth >= 900 && innerHeight >= 560;
+            const editando = () => document.body.classList.contains('me-on') || document.body.classList.contains('md-on');
+            function qual() { const y = innerHeight * .5; let k = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= y) k = i; }); return k; }
+            function ativa(i) {
+                if (i === at) return; at = i; secs.forEach((s, k) => { s.classList.toggle('ativa', k === i); if (k === i) s.classList.add('vista'); });
+                pdFundo.ir(secs[i]); contar(secs[i]); document.body.dataset.lado = secs[i].dataset.lado; document.body.dataset.fim = i === secs.length - 1 ? '1' : ''; progress.style.width = 100 * i / (secs.length - 1) + '%'; bts.forEach((b, k) => k === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+                nextBtn.classList.add('visible'); nextIcon && nextBtn.classList.toggle('fim', i === secs.length - 1);
+            }
+            function goTo(i) {
+                i = Math.max(0, Math.min(secs.length - 1, i)); if (i === at || preso) return;
+                if (!palco() || QUIETO || editando()) { secs[i].scrollIntoView({ behavior: QUIETO ? 'instant' : 'smooth', block: 'start' }); return; }
+                preso = true; document.body.dataset.dir = i > at ? 'd' : 'e'; const sai = secs[at]; sai.classList.add('sai');
+                setTimeout(() => { secs[i].scrollIntoView({ behavior: 'instant', block: 'start' }); sai.classList.remove('sai'); ativa(i); }, 330); setTimeout(() => { preso = false; }, 1250);
+            }
+            window.pdIr = goTo; bts.forEach((b, i) => b.onclick = () => goTo(i));
+            document.querySelectorAll('a[data-ir]').forEach(a => a.onclick = e => { e.preventDefault(); goTo(secs.findIndex(s => s.id === a.dataset.ir)); });
+            addEventListener('scroll', () => { if (!preso) ativa(qual()); }, { passive: true });
+            addEventListener('wheel', e => {
+                if (!palco() || editando() || e.ctrlKey || QUIETO) return; const r = secs[at].getBoundingClientRect(), d = e.deltaY > 0 ? 1 : -1;
+                if (r.height > innerHeight + 4 && (d > 0 ? r.bottom > innerHeight + 4 : r.top < -4)) return; e.preventDefault(); if (!preso && Math.abs(e.deltaY) > 4) goTo(at + d);
+            }, { passive: false });
+            nextBtn.onclick = () => goTo(at === secs.length - 1 ? 0 : at + 1);
+            document.addEventListener('keydown', e => {
+                if (editando() || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return; const k = e.key;
+                if (['ArrowRight', 'ArrowDown', 'PageDown'].includes(k) || (k === ' ' && !/^(A|BUTTON)$/.test(e.target.tagName))) { e.preventDefault(); goTo(at + 1); } else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(k)) { e.preventDefault(); goTo(at - 1); } else if (k === 'Home') { e.preventDefault(); goTo(0); } else if (k === 'End') { e.preventDefault(); goTo(secs.length - 1); } else if (k.toLowerCase() === 'f') { if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {}); else document.exitFullscreen(); }
+            });
+            const pz = document.getElementById('pd-pausa'), rot = () => { pz.textContent = parado ? 'Ativar movimento' : 'Pausar movimento'; pdFundo.pausa = parado; }; rot(); pz.onclick = () => { parado = !parado; rot(); };
+            ativa(qual());
+        })();
+    </script>
+</body>
+
 </html>
